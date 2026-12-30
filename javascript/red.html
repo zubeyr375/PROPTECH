@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Event</title>
+</head>
+<body>
+
+    <button id="myButton">Click me</button>
+
+    <p id="message">Waiting for a click...</p>
+
+    <script>
+        const button = document.querySelector("#myButton");
+        const message = document.querySelector("#message");
+
+        button.addEventListener("click", () => {
+            message.textContent = "Client side prog!";
+        });
+    </script>
+
+</body>
+</html>

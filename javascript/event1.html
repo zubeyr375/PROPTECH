@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Arthmetic</title>
+    <link rel="stylesheet" href="event1.css">
+</head>
+<body>
+    <button ondbclick="Add()">Add</button>
+    <button onclick="Sub()">SUb</button>
+    <button onclick="Mult()">Mult</button>
+    <button onclick="Div()">Div</button>
+    <script>
+
+    function Add(){
+        var x = Number(prompt("Enter the first number"));
+        var y = Number(prompt("Enter the second number"));
+        var sum = x+y;
+        alert("The added number value is= "+sum);
+    } 
+
+    function Sub(){
+        var x = Number(prompt("Enter the first number"));
+        var y = Number(prompt("Enter the second number"));
+        var sub = x-y;
+        alert("The Substracted number value is= "+sub);
+    }
+    function Mult(){
+         var x = Number(prompt("Enter the first number"));
+        var y = Number(prompt("Enter the second number"));
+        var mult = x * y;
+        alert("The Multiplied number value is= "+mult);
+    }
+    function Div(){
+        var x = Number(prompt("Enter the first number"));
+        var y = Number(prompt("Enter the second number"));
+        var div = x/y;
+        alert("The Divided number value is= "+div);
+    }
+    </script>
+</body>
+</html>

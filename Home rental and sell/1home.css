@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: beige;
+    color: darkslategrey;
+
+}
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background-color: skyblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px lawngreen;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+.navbar a {
+    color: white;
+    font-size: 16px;
+    margin-left: 25px;
+    transition: 0.3s;
+}

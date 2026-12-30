@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    <script>
+         var ch = Number(prompt("Choose what you like\n" + 
+            "1.HEUC\n"+
+             "2.Arthmetic\n"+
+             "3.Larger number\n"+
+             "4.which is vowel and consonant\n"+
+             "5.change Fahranite to Celisues\n\n"+
+             "Enter your choice"
+         ));
+       switch(ch)
+       {
+        case 1:
+       function h()
+       {
+        document.write("hope");
+       }
+       h();
+
+    break;
+
+    case 2:
+         function Arthmetic(){
+        var a,b,sum,sub,mult,div;
+        a = Number(prompt("Enter a the first number"));
+        b = Number(prompt("Enter a second number"));
+            sum=a+b;
+            sub=a-b;
+            mult=a*b;
+            div=a/b;
+            document.write  ("The addition is="+sum+"<br>")
+            document.write ("The Substraction is="+sub+"<br>");
+            document.write ("The Multiplication is="+mult+"<br>");
+            document.write ("The division is="+div);
+        }
+        Arthmetic();
+        break;
+
+        case 3:
+            function large(){
+                var a,b,c;
+                a = Number(prompt("Enter first number"));
+                b = Number(prompt("Enter second number"));
+                c = Number(prompt("Enter third number"));
+                 var d = Math.max(a,b,c);
+                 document.write("The largest number is "+d);
+            } 
+            large();
+            break;
+
+            case 4:
+                function letter(){
+                    var str = prompt("Enter a string");
+                        var vowel = 0;
+                        var consonant = 0;
+                    for(var i = 0; i < str.length; i++){
+                        var ch = str[i];
+                    if(ch == "a" || ch == "e" || ch == "i" || ch == "o" || ch == "u" ||
+                         ch == "A" || ch == "E" || ch == "I" || ch == "O" || ch == "U" 
+                    ){
+                        vowel++;
+                    }  else if((ch >= "a" && ch <="z") || (ch >= "A" && ch <= "Z")) {
+                        consonant++;
+                    } 
+                    }
+                    document.write("The letter is vowel "+vowel+"<br>");
+                    document.write("The letter is connsonant "+consonant);
+                }
+                letter();
+                break;
+
+                case 5:
+                    function Thermo(){
+                        var f,c,a;
+                        f = Number(prompt("Enter a dgree fahranite"));
+                        a = (f - 32) * 5;
+                        c = a/9;
+                        document.write("The dgree celicius is " +c);
+                    }
+                    Thermo();
+                    break;
+                    default :
+                    document.write("Invalid ");
+    }
+
+
+
+
+          
+        
+
+ 
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [];
+        let n = Number(prompt("Enter array size:"));
+
+for (let i = 0; i < n; i++) {
+    arr[i] = Number(prompt("Enter element " + (i + 1)));
+}
+
+let newElement = Number(prompt("Enter new element:"));
+
+arr.push(newElement);
+
+document.write("Updated array: " + arr);
+
+    </script>
+</body>
+</html>

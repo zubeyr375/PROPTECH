@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<head>
+    <title>AMZ Car Dealership</title>
+</head>
+<body>
+<form action="layout.html" method="get">
+    <fieldset bgcolor="lightblue">
+                <label>Search here</label><br>
+                    <input type="search" name="q" placeholder="search" autofocus>
+                    <input type="submit" value="Search"><br><br>
+            <legend>Registration</legend>
+                <input type="text" id="username" name="username" required="on" placeholder="Username" autocomplete="on"><br><br>
+                 <input type="password" id="password" name="password" required placeholder="Password" autocomplete="current-password"><br><br>
+    </fieldset>
+    <fieldset bgcolor="lightgreen">
+            <legend>Personal Information</legend>
+                 <input type="text" id="firstName" name="firstName" required placeholder="First Name"><br><br>
+                 <input type="text" id="lastName" name="lastName" required placeholder="Last Name"><br><br>
+                 <input type="email" id="email" name="email" required placeholder="Email"><br><br>
+    </fieldset>
+    <fieldset bgcolor="lightyellow">
+            <legend>Access Information</legend>
+                 <label>Phone Number</label>
+                    <input type="tel" id="phone" name="telephone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}" value="091-234-5678" required><br><br>
+                 <label value="gender">Gender</label>
+                    <input type="radio" value="male" name="gender" required>male
+                    <input type="radio" value="female" name="gender" required>female
+                    <input type="radio" value="male" name="gender" required>Mentaly unstable<br><br>
+    </fieldset>                
+    <fieldset bgcolor="lightpink;">
+            <legend>Course Information</legend> 
+                <label value="course">Select the courses you want to take</label><br>
+                    <input type="checkbox" name="name" placeholder="name">cyber security<br>
+                    <input type="checkbox" name="name" placeholder="name">python<br>
+                    <input type="checkbox" name="name" placeholder="name">Java<br>
+                    <input type="checkbox" name="name" placeholder="name">Design of computer<br><br>
+              <label value="course">Select the department you want to take</label><br>
+                    <textarea rows="2" cols="50" placeholder="Enter your department"></textarea>
+    </fieldset>
+    <fieldset bgcolor="lightgray;">
+            <legend>Country Information</legend>
+                <label value="name">COUNTRY</label>
+                    <select value="name" aria-placeholder="Country"required>
+                         <option value="JIMMA">JIMMA</option>
+                         <option value="ADAMA">ADAMA</option>
+                         <option value="HARAR">HARAR</option>
+                         <option value="WELDIYA">WELDIYA</option><br><br>
+                    </select><br><br>
+                       <label>Hyperlink</label>
+                    <input type="url" name="website" placeholder="Website"><br><br>
+                <label>upload your file</label>    
+                    <input type="file" name="file"><br><br>
+    </fieldset>
+    <fieldset>
+            <legend> date information</legend>
+                <label>start and end dates</label><br>
+                    <input type="date" name="startdate"><br>
+                    <input type="date" name="enddate"><br><br>
+                <label>Meeting Time</label><br>
+                    <input type="datetime-local" name="meetingtime"><br><br>
+                <label>best month</label><br>
+                    <input type="month" name="mob"><br><br>
+                <label>best week</label><br>
+                    <input type="week" name="wob"><br><br> 
+                <label>your applicable age</label>
+                    <input type="number" name="num" min="20" max="50">           
+    </fieldset>
+    <fieldset bgcolor="lightcoral;">
+            <legend>Color Information</legend>                
+                <input type="color" name="upclick" value="#ff0000" ><br><br>
+                <input type="color" name="downclick" value="#00ff00"><br><br>
+                    <input type="image" src="myimage/car2.png" alt="Submit" width="30%" height="20%"><br><br>
+            <legend>Disabled Input</legend>        
+                <input type="text" name="unname" placeholder="opinion" disabled><br><br>
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset"> 
+    </fieldset>
+</form>
+</body>
+</html>

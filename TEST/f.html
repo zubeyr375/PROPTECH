@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Document</title>
+<style>
+.Card {
+padding: 10px;
+width: 100%;
+}
+</style>
+</head>
+<body>
+<section width="100%">
+<button onclick="course()">Display</button>
+</section>
+<br />
+<button onclick="Add()">Add</button>
+<button onclick="Sub()">Sub</button>
+<button onclick="Mul()">Mul</button>
+<button onclick="Div()">Div</button>
+</body>
+<script>
+function course() {
+alert("IP1");
+}
+
+function Add(a, b) {
+var a = Number(prompt("please enter the value of a"));
+var b = Number(prompt("please enter the value of b"));
+let result = a + b;
+alert("Total: " + result);
+}
+function Sub(a, b) {
+var a = Number(prompt("please enter the value of a"));
+var b = Number(prompt("please enter the value of b"));
+let result = a - b;
+alert("Total: " + result);
+}
+function Mul(a, b) {
+var a = Number(prompt("please enter the value of a"));
+var b = Number(prompt("please enter the value of b"));
+let result = a * b;
+alert("Total: " + result);
+}
+function Div(a, b) {
+var a = Number(prompt("please enter the value of a"));
+var b = Number(prompt("please enter the value of b"));
+let result = a / b;
+alert("Total: " + result);
+}
+</script>
+</html>

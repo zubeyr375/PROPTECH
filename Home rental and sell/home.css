@@ -1,0 +1,371 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #fff8ed;
+    background:
+        linear-gradient(
+            rgba(55, 39, 26, 0.65),
+            rgba(55, 39, 26, 0.65)
+        ),
+        url("../houseimg/h1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem 9%;
+    background-color: rgba(55, 39, 26, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: #f5e6cc;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    color: #c69c6d;
+}
+
+nav a {
+    font-size: 1.7rem;
+    color: #fff8ed;
+    margin-left: 4rem;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d2a679;
+    border-bottom: 3px solid #d2a679;
+}
+
+@media (max-width: 995px) {
+    nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 40%;
+        background-color: #37271a;
+        border-left: 1px solid #d2b48c;
+        border-bottom-left-radius: 2rem;
+        padding: 1rem 0;
+    }
+
+    nav a {
+        display: block;
+        margin: 3rem;
+        font-size: 2rem;
+    }
+
+    nav a:hover,
+    nav a.active {
+        padding: 1rem;
+        border-radius: 0.5rem;
+        border-bottom: 3px solid #d2a679;
+    }
+}
+
+section {
+    min-height: 100vh;
+    padding: 5rem 9%;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    min-height: 100vh;
+}
+
+.home .home-content {
+    width: 55%;
+    color: #fff8ed;
+    font-size: 1.6rem;
+    line-height: 1.5;
+}
+
+.home-content h1 {
+    font-size: 4rem;
+    color: #fff3df;
+}
+
+.home-content span {
+    color: #d2a679;
+}
+
+.photo {
+    width: 40%;
+    max-width: 450px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 2rem;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+    display: block;
+    transition: 0.5s ease;
+}
+
+.photo img:hover {
+    transform: scale(1.1);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    color: #fff8ed;
+    background-color: #a77b50;
+    border-radius: 4rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    letter-spacing: 0.1rem;
+    font-weight: 500;
+    border: 0.2rem solid #a77b50;
+}
+
+.btn:hover {
+    background-color: #795638;
+    color: #fff8ed;
+    transform: translateY(-0.5rem) scale(1.03);
+    box-shadow: 0 0 25px rgba(210, 166, 121, 0.5);
+}
+
+@keyframes cursor {
+    to {
+        border-left: 3px solid #d2a679;
+    }
+}
+
+@keyframes words {
+    0%, 20% {
+        content: 'house deal';
+    }
+    20%, 40% {
+        content: 'rental property';
+    }
+    40%, 60% {
+        content: 'sell your home';
+    }
+    60%, 80% {
+        content: 'find your dream home';
+    }
+    80%, 100% {
+        content: 'home investment';
+    }
+}
+
+@media (max-width: 1000px) {
+    .home {
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 995px) {
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        margin: 5rem 4rem 0;
+        text-align: center;
+    }
+
+    .home .home-content {
+        width: 100%;
+    }
+
+    .home .home-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .home .home-content h1 {
+        font-size: 5rem;
+    }
+
+    .photo {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+.footer {
+    background-color: #37271a;
+    padding: 3rem 9%;
+    text-align: center;
+    border-top: 2px solid #c69c6d;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-social a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border: 2px solid #f5e6cc;
+    border-radius: 50%;
+    color: #fff8ed;
+    font-size: 2rem;
+    transition: 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #d2a679;
+    border-color: #d2a679;
+    transform: translateY(-5px);
+}
+
+.footer-content p {
+    font-size: 1.5rem;
+    color: #fff8ed;
+    margin: 1rem 0;
+}
+
+.developers span {
+    color: #d2a679;
+    font-weight: bold;
+}
+
+.copyright {
+    font-size: 1.3rem;
+    color: #c9b8a3 !important;
+    margin-top: 2rem !important;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(35, 25, 17, 0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.popup:target {
+    display: flex;
+}
+
+.popup-box {
+    position: relative;
+    width: 90%;
+    max-width: 450px;
+    padding: 3rem;
+    background: #fff3df;
+    border: 2px solid #a77b50;
+    border-radius: 2rem;
+    box-shadow: 0 0 25px rgba(210, 166, 121, 0.4);
+    text-align: center;
+}
+
+.popup-box h2 {
+    font-size: 3rem;
+    color: #795638;
+    margin-bottom: 1rem;
+}
+
+.popup-box p {
+    font-size: 1.5rem;
+    color: #493526;
+    margin-bottom: 2rem;
+}
+
+.popup-box input {
+    width: 100%;
+    padding: 1.3rem;
+    margin: 1rem 0;
+    background: #fffaf2;
+    color: #493526;
+    border: 1px solid #b99a78;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+
+.popup-box input:focus {
+    border: 1px solid #a77b50;
+}
+
+.popup-btn {
+    width: 100%;
+    padding: 1.3rem;
+    margin-top: 2rem;
+    background: #a77b50;
+    color: #fff8ed;
+    font-size: 17px;
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.popup-btn:hover {
+    background: #795638;
+    color: white;
+}
+
+.close {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    font-size: 3.5rem;
+    color: #795638;
+}
+
+.close:hover {
+    color: #c69c6d;
+}
+
+.switch a {
+    color: #795638;
+    font-weight: bold;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}

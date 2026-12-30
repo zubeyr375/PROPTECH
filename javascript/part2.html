@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+          <button id="Person"> person</button>
+        <p id="output">Click the button to see the object</p>
+
+  <script>
+  
+    const person = {
+      name: "test",
+      age: 25,
+      city: "AA"
+    }
+
+
+    const button = document.querySelector("#Person");
+    const output = document.querySelector("#output");
+
+  
+    button.addEventListener("click", () => {
+      output.textContent =
+        `${person.name} is ${person.age} years old and lives in ${person.city}`;
+    });
+    </script>
+</body>
+</html>
